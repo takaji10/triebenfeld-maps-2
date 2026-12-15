@@ -1,0 +1,113 @@
+{
+  "@context": [
+    "http://iiif.io/api/extension/georef/1/context.json",
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
+  "type": "Annotation",
+  "motivation": "georeferencing",
+  "target": {
+    "type": "SpecificResource",
+    "source": {
+      "id": "https://takaji10.github.io/triebenfeld-maps-2/trojwiorstowkiloc",
+      "type": "ImageService3",
+      "profile": "level0",
+      "width": 7844,
+      "height": 6045
+    },
+    "selector": {
+      "type": "SvgSelector",
+      "value": "<svg width=\"7844\" height=\"6045\"><polygon points=\"0,0 7844,0 7844,6045 0,6045\" /></svg>"
+    }
+  },
+  "body": {
+    "type": "FeatureCollection",
+    "transformation": {
+      "type": "polynomial",
+      "options": {
+        "order": 1
+      }
+    },
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            2640,
+            3766
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.6896083348,
+            52.1658972305
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            3156,
+            5454
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.8155541412,
+            52.0166446326
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            7354,
+            5242
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            18.4428477279,
+            52.1008970836
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            7402,
+            1273
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            18.3481335632,
+            52.4769843055
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            4026,
+            2728
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.8731036179,
+            52.2866490636
+          ]
+        }
+      }
+    ]
+  }
+}
