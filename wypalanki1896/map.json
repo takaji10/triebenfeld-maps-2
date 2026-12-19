@@ -1,0 +1,13 @@
+{
+  "map": "wypalanki1896",
+  "width": 3837,
+  "height": 3472,
+  "tiled_width": 3793,
+  "tiled_height": 3280,
+  "crop": [
+    32,
+    12,
+    3793,
+    3280
+  ]
+}

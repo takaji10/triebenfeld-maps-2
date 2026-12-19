@@ -1,0 +1,13 @@
+{
+  "map": "drzewce1868",
+  "width": 3500,
+  "height": 2900,
+  "tiled_width": 3408,
+  "tiled_height": 2632,
+  "crop": [
+    44,
+    44,
+    3408,
+    2632
+  ]
+}

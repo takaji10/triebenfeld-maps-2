@@ -1,0 +1,13 @@
+{
+  "map": "kopojno1910a",
+  "width": 3500,
+  "height": 3036,
+  "tiled_width": 3424,
+  "tiled_height": 2636,
+  "crop": [
+    36,
+    32,
+    3424,
+    2636
+  ]
+}

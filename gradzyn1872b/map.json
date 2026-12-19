@@ -1,0 +1,13 @@
+{
+  "map": "gradzyn1872b",
+  "width": 3500,
+  "height": 3334,
+  "tiled_width": 3432,
+  "tiled_height": 3098,
+  "crop": [
+    32,
+    32,
+    3432,
+    3098
+  ]
+}

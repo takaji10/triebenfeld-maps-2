@@ -1,0 +1,13 @@
+{
+  "map": "swiatniki1900a",
+  "width": 3500,
+  "height": 3281,
+  "tiled_width": 3436,
+  "tiled_height": 2881,
+  "crop": [
+    28,
+    28,
+    3436,
+    2881
+  ]
+}

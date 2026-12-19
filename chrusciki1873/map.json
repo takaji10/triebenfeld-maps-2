@@ -1,0 +1,13 @@
+{
+  "map": "chrusciki1873",
+  "width": 3500,
+  "height": 3226,
+  "tiled_width": 3260,
+  "tiled_height": 3006,
+  "crop": [
+    28,
+    20,
+    3260,
+    3006
+  ]
+}
