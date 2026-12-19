@@ -1,0 +1,129 @@
+{
+  "@context": [
+    "http://iiif.io/api/extension/georef/1/context.json",
+    "http://iiif.io/api/presentation/3/context.json"
+  ],
+  "type": "Annotation",
+  "motivation": "georeferencing",
+  "target": {
+    "type": "SpecificResource",
+    "source": {
+      "id": "https://takaji10.github.io/triebenfeld-maps-2/chrzanowski1859",
+      "type": "ImageService3",
+      "profile": "level0",
+      "width": 17436,
+      "height": 13816
+    },
+    "selector": {
+      "type": "SvgSelector",
+      "value": "<svg width=\"17436\" height=\"13816\"><polygon points=\"0,0 17436,0 17436,13816 0,13816\" /></svg>"
+    }
+  },
+  "body": {
+    "type": "FeatureCollection",
+    "transformation": {
+      "type": "polynomial",
+      "options": {
+        "order": 1
+      }
+    },
+    "features": [
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            1161,
+            12465
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            16.7840784782,
+            51.9587230782
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            15835,
+            12640
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            19.4802349798,
+            52.0673358678
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            1140,
+            1436
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            16.4574176067,
+            53.2285719653
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            16328,
+            1170
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            19.3714338534,
+            53.4055825298
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            8395,
+            7346
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            18.0019408458,
+            52.6352148923
+          ]
+        }
+      },
+      {
+        "type": "Feature",
+        "properties": {
+          "resourceCoords": [
+            7249,
+            11359
+          ]
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            17.8972488635,
+            52.1678286604
+          ]
+        }
+      }
+    ]
+  }
+}
